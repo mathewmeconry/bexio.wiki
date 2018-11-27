@@ -13,3 +13,4 @@
 - [Sales Order Management](Sales-Order-Management)
   - [Estimates](Sales-Order-Management#estimates)
   - [Orders](Sales-Order-Management#orders)
+  - [Invoices](Sales-Order-Management#invoices)
