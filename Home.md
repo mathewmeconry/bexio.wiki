@@ -14,3 +14,55 @@
   - [Estimates](Sales-Order-Management#estimates)
   - [Orders](Sales-Order-Management#orders)
   - [Invoices](Sales-Order-Management#invoices)
+
+## Missing Functions
+- Sales Order Management
+  - Reminders
+  - Bills
+  - Expenses
+  - Document settings
+  - Default positions
+  - Item positions
+  - Text positions
+  - Sub positions
+  - Subtotal positions
+  - Pagebreak positions
+  - Discount positions
+- Leads
+  - Leads
+  - Lead sources
+  - Lead statuses
+- Items
+  - Items
+  - Item types
+  - Stock locations
+  - Stock areas
+- Projects
+  - Projects
+  - Project statuses
+  - Project types
+- Timesheets
+  - Timetrackings
+  - Timetracking Statuses
+- Tasks
+  - Tasks
+  - Priorities
+  - Statuses
+- Other
+  - Accounts
+  - Account groups
+  - Accounting
+  - Bank accounts
+  - Business activities
+  - Charts and dashboard data
+  - Client
+  - Communication types
+  - Company profile
+  - Countries
+  - Currencies
+  - Languages
+  - Logopaper
+  - Payment types
+  - Taxes
+  - Units
+  - Users
