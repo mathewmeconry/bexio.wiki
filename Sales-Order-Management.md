@@ -41,3 +41,25 @@
 - createOrderRepetition
 - showOrderRepetition
 - deleteOrderRepetition
+
+## Invoices
+- listInvoices
+- searchInvoices
+- showInvoice
+- createInvoice
+- overwriteInvoice
+- editInvoice
+- deleteInvoice
+- showInvoicePdf
+- copyInvoice
+- issueInvoice
+- markAsSentInvoice
+- sendInvoice
+- listInvoiceComments
+- searchInvoiceComments
+- showInvoiceComment
+- createInvoiceComment
+- listInvoicePayments
+- createInvoicePayment
+- showInvoicePayment
+- deleteInvoicePayment
