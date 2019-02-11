@@ -1,9 +1,9 @@
 # Functions
 ## Orders
-- listOrders
-- searchOrders
-- showOrder
-- createOrder
-- overwriteOrder
-- editOrder
-- deleteOrder
+- list
+- search
+- show
+- create
+- overwrite
+- edit
+- delete
