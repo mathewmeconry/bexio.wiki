@@ -7,7 +7,6 @@
 - overwriteContact
 - editContact
 - deleteContact
-- bulkCreateContacts
 
 ## Types
 - listTypes
@@ -35,30 +34,3 @@
 - overwriteRelation
 - editRelation
 - deleteRelation
-
-## Additional Addresses
-- listAdditionalAddresses
-- searchAdditionalAddresses
-- showAdditionalAddress
-- createAdditionalAddress
-- overwriteAdditionalAddress
-- editAdditionalAddress
-- deleteAdditionalAddress
-
-## Salutations
-- listSalutations
-- searchSalutations
-- showSalutation
-- createSalutation
-- overwriteSalutation
-- editSalutation
-- deleteSalutation
-
-## Titles
-- listTitles
-- searchTitles
-- showTitle
-- createTitle
-- overwriteTitle
-- editTitle
-- deleteTitle
