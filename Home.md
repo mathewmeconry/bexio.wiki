@@ -5,6 +5,7 @@
   - [Sectors](Contacts#sectors)
   - [Groups](Contacts#groups)
   - [Relations](Contacts#relations)
+- [Sales Order Management](Sales-Order-Management)
 
 ## Missing Functions
 - Contacts
