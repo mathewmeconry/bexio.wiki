@@ -5,18 +5,17 @@
   - [Sectors](Contacts#sectors)
   - [Groups](Contacts#groups)
   - [Relations](Contacts#relations)
-  - [Additional Addresses](Contacts#additional-addresses)
-  - [Salutations](Contacts#salutations)
-  - [Titles](Contacts#titles)
-- [Notes](Notes)
-- [Calendar](Calendar)
-- [Sales Order Management](Sales-Order-Management)
-  - [Estimates](Sales-Order-Management#estimates)
-  - [Orders](Sales-Order-Management#orders)
-  - [Invoices](Sales-Order-Management#invoices)
 
 ## Missing Functions
+- Contacts
+  - Additional Addresses
+  - Salutations
+  - Titles
+- Notes
+- Calendar
 - Sales Order Management
+  - Estimates
+  - Invoices
   - Reminders
   - Bills
   - Expenses
