@@ -6,6 +6,9 @@
   - [Groups](Contacts#groups)
   - [Relations](Contacts#relations)
 - [Sales Order Management](Sales-Order-Management)
+  - [Orders](Sales-Order-Management#orders)
+  - [Bills](Sales-Order-Management#bills)
+  - [Expenses](Sales-Order-Management#expenses)
 
 ## Missing Functions
 - Contacts
@@ -18,8 +21,6 @@
   - Estimates
   - Invoices
   - Reminders
-  - Bills
-  - Expenses
   - Document settings
   - Default positions
   - Item positions
