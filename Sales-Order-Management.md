@@ -12,6 +12,7 @@
 - list
 - search
 - show
+- create
 
 ## Expenses
 - list
