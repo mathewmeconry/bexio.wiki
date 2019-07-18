@@ -9,6 +9,9 @@
   - [Orders](Sales-Order-Management#orders)
   - [Bills](Sales-Order-Management#bills)
   - [Expenses](Sales-Order-Management#expenses)
+- [Timesheets](Timesheets)
+  - [Timetrackings](Timesheets#timetrackings)
+  - [Timetracking Statuses](Timesheets#timetracking-statuses)
 
 ## Missing Functions
 - Contacts
@@ -42,9 +45,6 @@
   - Projects
   - Project statuses
   - Project types
-- Timesheets
-  - Timetrackings
-  - Timetracking Statuses
 - Tasks
   - Tasks
   - Priorities
