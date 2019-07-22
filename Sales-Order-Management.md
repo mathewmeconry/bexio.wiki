@@ -13,6 +13,8 @@
 - search
 - show
 - create
+- issue
+- revertIssue
 
 ## Expenses
 - list
