@@ -9,9 +9,16 @@
   - [Orders](Sales-Order-Management#orders)
   - [Bills](Sales-Order-Management#bills)
   - [Expenses](Sales-Order-Management#expenses)
+- [Projects](Projects)
+  - [Projects](Projects#projects)
+  - [Project statuses](Projects#project-statuses)
+  - [Project types](Projects#project-types)
 - [Timesheets](Timesheets)
   - [Timetrackings](Timesheets#timetrackings)
   - [Timetracking Statuses](Timesheets#timetracking-statuses)
+- [Other](Other)
+  - [Business activities](Other#business-activities)
+  - [Users](Other#users)
 
 ## Missing Functions
 - Contacts
@@ -41,10 +48,6 @@
   - Item types
   - Stock locations
   - Stock areas
-- Projects
-  - Projects
-  - Project statuses
-  - Project types
 - Tasks
   - Tasks
   - Priorities
@@ -54,7 +57,6 @@
   - Account groups
   - Accounting
   - Bank accounts
-  - Business activities
   - Charts and dashboard data
   - Client
   - Communication types
@@ -66,4 +68,3 @@
   - Payment types
   - Taxes
   - Units
-  - Users
