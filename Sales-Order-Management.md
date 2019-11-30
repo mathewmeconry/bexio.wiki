@@ -17,8 +17,8 @@
 - revertIssue
 - listPayments
 - showPayment
-- createPayment (Attention: Scope kb_bill_edit is needed)
-- deletePayment (Attention: Scope kb_bill_edit is needed)
+- createPayment (Attention: Scope kb_bill_edit is additionally needed to the docs list)
+- deletePayment (Attention: Scope kb_bill_edit is additionally needed to the docs list)
 
 ## Expenses
 - list
