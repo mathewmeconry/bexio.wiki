@@ -16,6 +16,8 @@
 - [Timesheets](Timesheets)
   - [Timetrackings](Timesheets#timetrackings)
   - [Timetracking Statuses](Timesheets#timetracking-statuses)
+- [Items](Items)
+  - [Items](Items#items)
 - [Other](Other)
   - [Business activities](Other#business-activities)
   - [Users](Other#users)
@@ -44,7 +46,6 @@
   - Lead sources
   - Lead statuses
 - Items
-  - Items
   - Item types
   - Stock locations
   - Stock areas
