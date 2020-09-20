@@ -3,6 +3,6 @@
 * list
 * create
 * search
-* get
+* show
 * edit
 * delete
